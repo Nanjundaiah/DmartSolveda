@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "790379758023",
+    "project_id": "dmarttestenew",
+    "storage_bucket": "dmarttestenew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790379758023:android:60aab1d2ceab03948a59e2",
+        "android_client_info": {
+          "package_name": "com.dmart.dmarttest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "790379758023-m8s496ok1rmqald1lb0p2kitq0a2uojj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dmart.dmarttest",
+            "certificate_hash": "a53266e406d20cb942b9673544de13f749288430"
+          }
+        },
+        {
+          "client_id": "790379758023-atvoe6gpudko23f3agi60qt52f5prcf8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDp1ObBx32MkrVbddo7GcOXeK6FP8pEXrs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "790379758023-atvoe6gpudko23f3agi60qt52f5prcf8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
